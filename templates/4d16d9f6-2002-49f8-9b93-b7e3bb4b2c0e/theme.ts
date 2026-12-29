@@ -1,0 +1,10 @@
+export const BG = '#131313';
+export const WHITE = '#f2f0eb';
+export const ORANGE = '#ff6a00';
+export const RED = '#c8240c';
+export const GOLD = '#ffc13a';
+export const CARD_W = 560;
+export const CARD_H = 315;
+export const GAP_X = 52;
+export const GAP_Y = 46;
+export const MICRO = '10px "Helvetica Neue", Arial, sans-serif';
