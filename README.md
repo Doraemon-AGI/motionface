@@ -1,28 +1,38 @@
-# motionface
+# Motion Face · Remotion 复刻合集
 
-[motionface.cc](https://motionface.cc/) 的 Remotion 模板脚手架仓库：用代码写动效，渲染成视频，再绑定回广场的动效片段。
+一个公开仓库收录所有 Motion Face 动效片段的 Remotion 可编辑源码。每个片段一个独立目录 + 一个独立 Composition，共用同一份依赖，装一次即可渲染全部。
+
+## 模板索引
+
+| 动效片段 ID | 标题 | 目录 | 规格 |
+|---|---|---|---|
+| `ad1b3f0a-1770-4743-a28f-9a7ad9c378af` | 立体书：约束越多，作品越能脱颖而出 | `templates/ad1b3f0a-1770-4743-a28f-9a7ad9c378af/` | 1920×1080 / 30fps / 1146 帧（38.2s） |
+| `Motion` | 起始脚手架模板 | `src/Motion.tsx` | 1080×1920 / 30fps / 120 帧 |
 
 ## 快速开始
 
-```bash
+```sh
 npm install
-npm run studio     # 打开 Remotion Studio 实时预览
-npm run render     # 渲染成 out/motion.mp4
+npm run studio     # Remotion Studio，左侧可切换任意 Composition
 npm run typecheck  # 类型检查
 ```
 
-## 目录
+## 渲染指定片段
 
-```
-src/
-  index.ts    # 入口，调用 registerRoot
-  Root.tsx    # 注册 Composition（尺寸、时长、帧率在这里改）
-  Motion.tsx  # 起始动效模板，替换成你的内容
-remotion.config.ts
+Composition ID 与动效片段 ID 一致：
+
+```sh
+npx remotion render src/index.ts ad1b3f0a-1770-4743-a28f-9a7ad9c378af out/ad1b3f0a-1770-4743-a28f-9a7ad9c378af.mp4
 ```
 
-## 换成自己的模板
+渲染默认脚手架：
 
-1. 编辑 `src/Motion.tsx`，或新增组件并在 `src/Root.tsx` 里注册新的 `Composition`。
-2. `npm run studio` 预览，`npm run render` 导出视频。
-3. 在 motionface.cc 对应片段页点「绑定仓库」，填入本仓库地址（仓库需保持公开）。
+```sh
+npm run render     # 输出 out/motion.mp4
+```
+
+## 新增模板
+
+1. 在 `templates/<片段ID>/` 下放入 Remotion 组件；
+2. 在 `src/Root.tsx` 里新增一个 `<Composition id="<片段ID>" ... />`；
+3. 在上方索引表加一行。
