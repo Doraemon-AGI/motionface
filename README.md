@@ -2,21 +2,27 @@
 
 一个公开仓库收录所有 Motion Face 动效片段的 Remotion 可编辑源码。每个片段一个独立目录 + 一个独立 Composition，共用同一份依赖，装一次即可渲染全部。
 
-## 模板索引（11 个）
+## 模板索引（17 个）
 
 | 动效片段 ID | 标题 | 目录 | 规格 |
 |---|---|---|---|
+| `0b5aea77-e7fa-407e-ae3c-65d9a2bc0539` | 星尘漂浮粒子背景 | `templates/0b5aea77-e7fa-407e-ae3c-65d9a2bc0539/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `0b5c2a71-0732-4830-bd0a-1bdf15ff5f26` | 金粒波浪 · 复刻 01 | `templates/0b5c2a71-0732-4830-bd0a-1bdf15ff5f26/` | 1920×1080 / 30fps / 120 帧（4.0s） |
+| `1e5c08ce-497f-4187-bf3a-826f0744436b` | 徐汇vs长宁户籍出生数：红色禁止符动效 | `templates/1e5c08ce-497f-4187-bf3a-826f0744436b/` | 1080×1920 / 30fps / 165 帧（5.5s） |
 | `24c4cf6a-0746-47e5-8dfc-f1db46c13fad` | 画中画旋落交接 | `templates/24c4cf6a-0746-47e5-8dfc-f1db46c13fad/` | 1920×1080 / 30fps / 92 帧（3.1s） |
 | `41c7c972-ab9f-42e2-8cd9-bd4382114bf1` | 一张卡拆成两类｜分类对比动效 | `templates/41c7c972-ab9f-42e2-8cd9-bd4382114bf1/` | 1280×720 / 30fps / 87 帧（2.9s） |
 | `4cd33198-04ab-4e7b-80f7-ede5411dcd4f` | Motion Design. Idol. Package animtion for Power couple pack. | `templates/4cd33198-04ab-4e7b-80f7-ede5411dcd4f/` | 720×1280 / 30fps / 78 帧（2.6s） |
 | `4d16d9f6-2002-49f8-9b93-b7e3bb4b2c0e` | 六卡片 · 连续运镜空间画廊 | `templates/4d16d9f6-2002-49f8-9b93-b7e3bb4b2c0e/` | 1920×1080 / 60fps / 776 帧（13.0s） |
 | `5b4f0e51-ed24-482b-9219-e77dbc5413c9` | 热成像扫描加载 | `templates/5b4f0e51-ed24-482b-9219-e77dbc5413c9/` | 720×960 / 30fps / 99 帧（3.3s） |
 | `60dc09c6-9ec8-404b-a3a1-d02e3e334f6b` | 产业时间轴：西岸艺术区2019节点 | `templates/60dc09c6-9ec8-404b-a3a1-d02e3e334f6b/` | 1080×1920 / 30fps / 132 帧（4.4s） |
+| `6afd752d-5e53-470b-8b6f-10e892a26a38` | 东安一村→安澜上海：携程总部的迁移故事 | `templates/6afd752d-5e53-470b-8b6f-10e892a26a38/` | 1080×1920 / 30fps / 173 帧（5.8s） |
+| `6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6` | Money Typography · Remotion 复刻 | `templates/6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6/` | 720×1280 / 30fps / 150 帧（5.0s） |
 | `7f6a33d3-83e5-4c41-89fe-0910881e46c6` | 鱼眼畸变效果（Fisheye + 摩尔纹 + 暗角） | `templates/7f6a33d3-83e5-4c41-89fe-0910881e46c6/` | 1080×1102 / 30fps / 60 帧（2.0s） |
 | `88ad9830-075a-4017-a145-adfead5cbee3` | LeXplume｜Handwriting Animation | `templates/88ad9830-075a-4017-a145-adfead5cbee3/` | 1920×1080 / 30fps / 101 帧（3.4s） |
 | `ad1b3f0a-1770-4743-a28f-9a7ad9c378af` | 立体书：约束越多，作品越能脱颖而出 | `templates/ad1b3f0a-1770-4743-a28f-9a7ad9c378af/` | 1920×1080 / 30fps / 1146 帧（38.2s） |
 | `ad62a740-e37d-41b7-9294-b18a68906599` | fragpunk-logo-recreation Public | `templates/ad62a740-e37d-41b7-9294-b18a68906599/` | 1080×1440 / 30fps / 120 帧（4.0s） |
+| `daaaaa90-58df-4eb1-b069-d4c1a511e1f4` | 四项检查图解｜竖屏设备检查 B-roll | `templates/daaaaa90-58df-4eb1-b069-d4c1a511e1f4/` | 1080×1920 / 30fps / 150 帧（5.0s） |
+| `e42ebb41-e0eb-4c09-8895-5b4df6f21aa2` | Windows · 彩色文件夹与手势 | `templates/e42ebb41-e0eb-4c09-8895-5b4df6f21aa2/` | 720×1280 / 30fps / 145 帧（4.9s） |
 | `Motion` | 起始脚手架模板 | `src/Motion.tsx` | 1080×1920 / 30fps / 120 帧 |
 
 ## 快速开始
