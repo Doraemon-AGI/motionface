@@ -2,7 +2,7 @@
 
 一个公开仓库收录所有 Motion Face 动效片段的 Remotion 可编辑源码。每个片段一个独立目录 + 一个独立 Composition，共用同一份依赖，装一次即可渲染全部。
 
-## 模板索引（110 个）
+## 模板索引（121 个）
 
 | 动效片段 ID | 标题 | 目录 | 规格 |
 |---|---|---|---|
@@ -16,9 +16,11 @@
 | `0b5aea77-e7fa-407e-ae3c-65d9a2bc0539` | 星尘漂浮粒子背景 | `templates/0b5aea77-e7fa-407e-ae3c-65d9a2bc0539/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `0b5c2a71-0732-4830-bd0a-1bdf15ff5f26` | 金粒波浪 · 复刻 01 | `templates/0b5c2a71-0732-4830-bd0a-1bdf15ff5f26/` | 1920×1080 / 30fps / 120 帧（4.0s） |
 | `0b66f6e0-a1a5-457c-a4b2-d903a75df7f5` | by sandydesignstudio | `templates/0b66f6e0-a1a5-457c-a4b2-d903a75df7f5/` | 736×414 / 30fps / 629 帧（21.1s） |
+| `1083e2a8-ac45-4907-81d9-23f90453295d` | PPT演讲及几个其他效果的微改动 | `templates/1083e2a8-ac45-4907-81d9-23f90453295d/` | 960×540 / 30fps / 3600 帧（120.0s） |
 | `12c4b8bf-27e4-49aa-8104-df1c63472734` | 液态金属环 · 原创 01 | `templates/12c4b8bf-27e4-49aa-8104-df1c63472734/` | 1280×720 / 30fps / 240 帧（8.0s） |
 | `171a0498-8ac7-4718-94f8-548959c2c224` | 霓虹电路 · 动态标题模板 | `templates/171a0498-8ac7-4718-94f8-548959c2c224/` | 2048×1152 / 30fps / 487 帧（16.2s） |
 | `1898ef89-a0cf-4fb2-90b1-d56d4b3f27fb` | Xiaomi-18-Pro-Optics | `templates/1898ef89-a0cf-4fb2-90b1-d56d4b3f27fb/` | 1920×1080 / 30fps / 900 帧（30.0s） |
+| `19d29152-b1c4-4a76-a257-87be0c548a5d` | 小猫加工厂 | `templates/19d29152-b1c4-4a76-a257-87be0c548a5d/` | 1440×1920 / 30fps / 3600 帧（120.0s） |
 | `1a8d74b3-4f0e-4bfd-8081-fd6033efe951` | 芯片弹跳 · 动态标题模板 | `templates/1a8d74b3-4f0e-4bfd-8081-fd6033efe951/` | 1280×720 / 30fps / 486 帧（16.2s） |
 | `1b0c4d12-1b06-42ca-883a-e75f475a9436` | 星光进度条 · Starlight Progress — Hana Player 动效拆解 | `templates/1b0c4d12-1b06-42ca-883a-e75f475a9436/` | 1920×1080 / 30fps / 450 帧（15.0s） |
 | `1e5c08ce-497f-4187-bf3a-826f0744436b` | 徐汇vs长宁户籍出生数：红色禁止符动效 | `templates/1e5c08ce-497f-4187-bf3a-826f0744436b/` | 1080×1920 / 30fps / 165 帧（5.5s） |
@@ -33,6 +35,7 @@
 | `2b32f19d-076d-4db6-97bd-b98d4111beff` | 星月来信：文字化作星月，汇入银河 | `templates/2b32f19d-076d-4db6-97bd-b98d4111beff/` | 1536×2048 / 30fps / 750 帧（25.0s） |
 | `2ce87c62-2623-4af7-9cd4-6473e2a231c2` | 树上的秋天化作了月光 | `templates/2ce87c62-2623-4af7-9cd4-6473e2a231c2/` | 3072×4096 / 30fps / 560 帧（18.7s） |
 | `2f3b733d-ab93-4c96-aa09-5e4a8493d856` | 剪纸风 · 收益证据墙（视觉精修版） | `templates/2f3b733d-ab93-4c96-aa09-5e4a8493d856/` | 1920×1080 / 30fps / 180 帧（6.0s） |
+| `36d252c4-e38f-4923-814a-244e952b06d0` | 公司产品介绍 | `templates/36d252c4-e38f-4923-814a-244e952b06d0/` | 1000×1000 / 30fps / 1917 帧（63.9s） |
 | `39810e8a-b99c-479b-aca8-3400132ace14` | 引力光群 · 原创 03 | `templates/39810e8a-b99c-479b-aca8-3400132ace14/` | 1280×720 / 30fps / 240 帧（8.0s） |
 | `3acf0ef6-4eef-4192-ba6c-c8023401aa6c` | 排行榜动画 ranking animation | `templates/3acf0ef6-4eef-4192-ba6c-c8023401aa6c/` | 1920×1080 / 30fps / 312 帧（10.4s） |
 | `3fb9f446-8689-4dff-8e12-a93c2d2e0b86` | 赛博地平线背景 | `templates/3fb9f446-8689-4dff-8e12-a93c2d2e0b86/` | 1920×1080 / 30fps / 180 帧（6.0s） |
@@ -66,6 +69,7 @@
 | `772dd12b-cd28-4635-a41d-207f9939c0a4` | ATTENTION:  𝐑𝐞𝐚𝐝 𝐂𝐚𝐩𝐭𝐢𝐨𝐧 👇 | `templates/772dd12b-cd28-4635-a41d-207f9939c0a4/` | 720×1280 / 30fps / 363 帧（12.3s） |
 | `7866332b-23ba-4cc4-9e3e-6fe7e137476d` | K线展示 | `templates/7866332b-23ba-4cc4-9e3e-6fe7e137476d/` | 1920×1080 / 30fps / 217 帧（7.3s） |
 | `7897aa6b-14ae-472a-81df-375a0611dbab` | 前后对比+文字特效 | `templates/7897aa6b-14ae-472a-81df-375a0611dbab/` | 720×1280 / 30fps / 570 帧（19.0s） |
+| `79762bd8-f0cb-463a-95d2-bf2f6a30dfde` | 剪纸风·需求纸卡与六步交付 | `templates/79762bd8-f0cb-463a-95d2-bf2f6a30dfde/` | 960×540 / 30fps / 1212 帧（40.4s） |
 | `7c2b8bb5-3839-47e1-b9a3-b647600042ff` | 液态铬镜 · 动态标题模板 | `templates/7c2b8bb5-3839-47e1-b9a3-b647600042ff/` | 1920×1080 / 30fps / 488 帧（16.3s） |
 | `7f6a33d3-83e5-4c41-89fe-0910881e46c6` | 鱼眼畸变效果（Fisheye + 摩尔纹 + 暗角） | `templates/7f6a33d3-83e5-4c41-89fe-0910881e46c6/` | 1080×1102 / 30fps / 60 帧（2.0s） |
 | `80483dd8-e5bb-4314-b92f-1dd3c54bf21a` | 机械劳动与创意 | `templates/80483dd8-e5bb-4314-b92f-1dd3c54bf21a/` | 1920×1080 / 60fps / 900 帧（15.0s） |
@@ -85,13 +89,16 @@
 | `9fdeb690-ec4b-43d4-a4a1-631c571b746b` | 黑金突入 · 动态标题模板 | `templates/9fdeb690-ec4b-43d4-a4a1-631c571b746b/` | 1920×1080 / 30fps / 487 帧（16.2s） |
 | `a31f84eb-8396-47d0-a51c-34f0c39cc731` | Rico® Supply — The Ring · Remotion 复刻 | `templates/a31f84eb-8396-47d0-a51c-34f0c39cc731/` | 720×900 / 30fps / 270 帧（9.0s） |
 | `a4b4a21d-9bd9-45d9-a450-f1a8419c673b` | 摄像机·光锥揭画（Camera Beam Reveal · HTML/SVG） | `templates/a4b4a21d-9bd9-45d9-a450-f1a8419c673b/` | 1920×1080 / 60fps / 288 帧（4.8s） |
+| `a589ef2a-ff3e-4920-a194-0e96b6e9fe84` | musk-kline-life | `templates/a589ef2a-ff3e-4920-a194-0e96b6e9fe84/` | 1080×1920 / 30fps / 4260 帧（142.0s） |
 | `ac82ea9f-f45b-48bc-91ba-0be113ac9040` | Mindset · FrameCo 动态思维模式 · Remotion 复刻 | `templates/ac82ea9f-f45b-48bc-91ba-0be113ac9040/` | 720×1280 / 60fps / 592 帧（9.9s） |
 | `ad1b3f0a-1770-4743-a28f-9a7ad9c378af` | 立体书：约束越多，作品越能脱颖而出 | `templates/ad1b3f0a-1770-4743-a28f-9a7ad9c378af/` | 1920×1080 / 30fps / 1146 帧（38.2s） |
 | `ad62a740-e37d-41b7-9294-b18a68906599` | fragpunk-logo-recreation Public | `templates/ad62a740-e37d-41b7-9294-b18a68906599/` | 1080×1440 / 30fps / 120 帧（4.0s） |
+| `af47b9f7-ca63-427f-b5d6-1e3a1980b697` | 星研链2026星火杯 | `templates/af47b9f7-ca63-427f-b5d6-1e3a1980b697/` | 1920×1080 / 30fps / 1200 帧（40.0s） |
 | `b5668c83-b03f-4855-8db9-3c5f74e66220` | 炫酷3D透视文字背景 | `templates/b5668c83-b03f-4855-8db9-3c5f74e66220/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `b8465a7b-b784-4c4b-bb20-a0550a8ddeee` | 常住人口变化：徐汇vs长宁五年数据全景 | `templates/b8465a7b-b784-4c4b-bb20-a0550a8ddeee/` | 1080×1920 / 30fps / 443 帧（14.8s） |
 | `bdde2b16-7ffb-4e5a-b033-bb71c96df34d` | Glass Conversation Bubbles · Remotion 复刻 | `templates/bdde2b16-7ffb-4e5a-b033-bb71c96df34d/` | 720×900 / 60fps / 271 帧（4.5s） |
 | `bfa66bb1-df13-4166-88a0-54a8b7fd531f` | 小克 30 秒剪完一条片 · 手绘剪辑软件小剧场 · Remotion 复刻 | `templates/bfa66bb1-df13-4166-88a0-54a8b7fd531f/` | 1920×1080 / 30fps / 900 帧（30.1s） |
+| `c3dd989a-1057-4f53-969c-6650f3ec2934` | 高考难度版图_无声版 | `templates/c3dd989a-1057-4f53-969c-6650f3ec2934/` | 1080×1920 / 30fps / 1080 帧（36.0s） |
 | `c5462447-22e1-4178-953d-38b54018e8bd` | SaaS Chat · 像素生成与空间画廊 | `templates/c5462447-22e1-4178-953d-38b54018e8bd/` | 1920×1080 / 60fps / 1655 帧（27.6s） |
 | `c6cf5711-8ca4-447a-9013-17174967a8ce` | 徐汇vs长宁：110倍动迁投入的最终对比 | `templates/c6cf5711-8ca4-447a-9013-17174967a8ce/` | 1080×1920 / 30fps / 210 帧（7.0s） |
 | `c6e67628-4344-4af6-9564-13e531082b96` | codex模仿claude使用6.3模型 | `templates/c6e67628-4344-4af6-9564-13e531082b96/` | 1920×1080 / 30fps / 900 帧（30.0s） |
@@ -101,7 +108,9 @@
 | `cf937642-2b79-4a9d-99a5-11a087302baa` | 徐汇滨江西岸艺术区：地图溶解特效 | `templates/cf937642-2b79-4a9d-99a5-11a087302baa/` | 1080×1920 / 30fps / 200 帧（6.7s） |
 | `d41bdf15-75ac-4e18-a15c-a55f1d08faf0` | 参考工程分析 · 文件夹展开 | `templates/d41bdf15-75ac-4e18-a15c-a55f1d08faf0/` | 1920×1080 / 60fps / 589 帧（9.8s） |
 | `d66b030a-7780-4c6f-91f6-2ba1e41403b0` | 云朵弹跳 · 动态标题模板 | `templates/d66b030a-7780-4c6f-91f6-2ba1e41403b0/` | 1280×720 / 30fps / 485 帧（16.2s） |
+| `d6d4ea89-8987-44ea-b30e-3913b2580cd9` | Finqube · 完整产品演绎 | `templates/d6d4ea89-8987-44ea-b30e-3913b2580cd9/` | 720×1280 / 60fps / 2722 帧（45.4s） |
 | `d7c33042-ea46-4cc8-98bf-43135fbd4294` | 星巴克｜More than just coffee · Remotion 复刻研究 #01 | `templates/d7c33042-ea46-4cc8-98bf-43135fbd4294/` | 720×1280 / 30fps / 361 帧（12.1s） |
+| `d88ddc90-b919-4969-a03b-6e71fa2485b6` | 剪纸风·双店报价与放大镜核验 | `templates/d88ddc90-b919-4969-a03b-6e71fa2485b6/` | 960×540 / 30fps / 1322 帧（44.1s） |
 | `daaaaa90-58df-4eb1-b069-d4c1a511e1f4` | 四项检查图解｜竖屏设备检查 B-roll | `templates/daaaaa90-58df-4eb1-b069-d4c1a511e1f4/` | 1080×1920 / 30fps / 150 帧（5.0s） |
 | `e137ecfd-2637-4335-ac35-526db20a5b6a` | 带音乐的排行变动视频 | `templates/e137ecfd-2637-4335-ac35-526db20a5b6a/` | 1080×1920 / 30fps / 240 帧（8.0s） |
 | `e3ee409a-50f7-4b4a-af27-288226e47a57` | claude_剪视频过程motion | `templates/e3ee409a-50f7-4b4a-af27-288226e47a57/` | 1280×720 / 30fps / 900 帧（30.1s） |
@@ -112,10 +121,12 @@
 | `e97a028b-5d67-4cdc-a889-f995a15dbc03` | faker-five-star-intro | `templates/e97a028b-5d67-4cdc-a889-f995a15dbc03/` | 1920×1080 / 60fps / 300 帧（5.0s） |
 | `ec94f480-6905-44ad-918b-fd4da19c5a25` | astra-motion | `templates/ec94f480-6905-44ad-918b-fd4da19c5a25/` | 1920×1080 / 60fps / 1800 帧（30.0s） |
 | `ee91bbae-8310-43d9-9700-960a887181ac` | Cyber 章节卡 · 动态标题模板 | `templates/ee91bbae-8310-43d9-9700-960a887181ac/` | 1280×720 / 30fps / 484 帧（16.1s） |
+| `f4807794-d1c0-441e-ba66-1a0c78c9874a` | 剪纸风·九宫档案与收入两极 | `templates/f4807794-d1c0-441e-ba66-1a0c78c9874a/` | 960×540 / 30fps / 1068 帧（35.6s） |
 | `f4feef0f-f240-47bc-a729-3d3dbfad91bf` | Chromatic Bloom · 色彩共生 / Remotion 程序动效 | `templates/f4feef0f-f240-47bc-a729-3d3dbfad91bf/` | 900×1200 / 30fps / 156 帧（5.2s） |
 | `f88d6375-6a9f-4140-a91b-21a62c9170c5` | 柔光流彩颗粒背景 | `templates/f88d6375-6a9f-4140-a91b-21a62c9170c5/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `fbcaa8f6-56af-4bc7-a218-51ba2137eaf3` | 开场motion | `templates/fbcaa8f6-56af-4bc7-a218-51ba2137eaf3/` | 1920×1080 / 30fps / 406 帧（13.6s） |
 | `fcdd866d-8e1c-4110-a513-27ffd1af1d5c` | Cozy Coffee · Remotion 复刻 | `templates/fcdd866d-8e1c-4110-a513-27ffd1af1d5c/` | 720×1280 / 25fps / 286 帧（11.4s） |
+| `ff76466d-a693-42a6-bce7-62d9f09239d1` | Giga · 幻觉检测与纠正 | `templates/ff76466d-a693-42a6-bce7-62d9f09239d1/` | 1920×1080 / 30fps / 2682 帧（89.4s） |
 | `Motion` | 起始脚手架模板 | `src/Motion.tsx` | 1080×1920 / 30fps / 120 帧 |
 
 ## 快速开始
