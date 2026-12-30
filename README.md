@@ -2,7 +2,7 @@
 
 一个公开仓库收录所有 Motion Face 动效片段的 Remotion 可编辑源码。每个片段一个独立目录 + 一个独立 Composition，共用同一份依赖，装一次即可渲染全部。
 
-## 模板索引（89 个）
+## 模板索引（99 个）
 
 | 动效片段 ID | 标题 | 目录 | 规格 |
 |---|---|---|---|
@@ -15,16 +15,22 @@
 | `0a1a589b-5e12-499f-81a1-5793d8a8bd20` | AI 输入页(可换 AI) | `templates/0a1a589b-5e12-499f-81a1-5793d8a8bd20/` | 1920×1080 / 30fps / 180 帧（6.1s） |
 | `0b5aea77-e7fa-407e-ae3c-65d9a2bc0539` | 星尘漂浮粒子背景 | `templates/0b5aea77-e7fa-407e-ae3c-65d9a2bc0539/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `0b5c2a71-0732-4830-bd0a-1bdf15ff5f26` | 金粒波浪 · 复刻 01 | `templates/0b5c2a71-0732-4830-bd0a-1bdf15ff5f26/` | 1920×1080 / 30fps / 120 帧（4.0s） |
+| `0b66f6e0-a1a5-457c-a4b2-d903a75df7f5` | by sandydesignstudio | `templates/0b66f6e0-a1a5-457c-a4b2-d903a75df7f5/` | 736×414 / 30fps / 629 帧（21.1s） |
 | `12c4b8bf-27e4-49aa-8104-df1c63472734` | 液态金属环 · 原创 01 | `templates/12c4b8bf-27e4-49aa-8104-df1c63472734/` | 1280×720 / 30fps / 240 帧（8.0s） |
 | `171a0498-8ac7-4718-94f8-548959c2c224` | 霓虹电路 · 动态标题模板 | `templates/171a0498-8ac7-4718-94f8-548959c2c224/` | 2048×1152 / 30fps / 487 帧（16.2s） |
 | `1a8d74b3-4f0e-4bfd-8081-fd6033efe951` | 芯片弹跳 · 动态标题模板 | `templates/1a8d74b3-4f0e-4bfd-8081-fd6033efe951/` | 1280×720 / 30fps / 486 帧（16.2s） |
 | `1b0c4d12-1b06-42ca-883a-e75f475a9436` | 星光进度条 · Starlight Progress — Hana Player 动效拆解 | `templates/1b0c4d12-1b06-42ca-883a-e75f475a9436/` | 1920×1080 / 30fps / 450 帧（15.0s） |
 | `1e5c08ce-497f-4187-bf3a-826f0744436b` | 徐汇vs长宁户籍出生数：红色禁止符动效 | `templates/1e5c08ce-497f-4187-bf3a-826f0744436b/` | 1080×1920 / 30fps / 165 帧（5.5s） |
 | `1f6419af-0fba-4b69-b76f-55bdc6196a29` | 8月27日 (2)(1)-15 | `templates/1f6419af-0fba-4b69-b76f-55bdc6196a29/` | 1920×1080 / 30fps / 240 帧（8.0s） |
+| `2295128d-7459-4e08-a5c8-a5c5efa5f043` | 星光进度条 · 横条歌词消散 — Hana Player 动效拆解 | `templates/2295128d-7459-4e08-a5c8-a5c5efa5f043/` | 1920×1080 / 30fps / 540 帧（18.0s） |
 | `24c4cf6a-0746-47e5-8dfc-f1db46c13fad` | 画中画旋落交接 | `templates/24c4cf6a-0746-47e5-8dfc-f1db46c13fad/` | 1920×1080 / 30fps / 92 帧（3.1s） |
 | `255e3138-b413-43bd-b1de-7c5326962649` | 黄铜表 · 动态标题模板 | `templates/255e3138-b413-43bd-b1de-7c5326962649/` | 1920×1080 / 30fps / 479 帧（16.0s） |
+| `265b77cf-465a-41b4-8f71-2046bea8feae` | coca-cola-popup-book | `templates/265b77cf-465a-41b4-8f71-2046bea8feae/` | 1920×1080 / 60fps / 1230 帧（20.5s） |
 | `2791eb51-0df5-4efa-812a-543d17a4f1f7` | Opener 开场 · 动态标题模板 | `templates/2791eb51-0df5-4efa-812a-543d17a4f1f7/` | 1920×1080 / 30fps / 485 帧（16.2s） |
 | `27b5c984-2c9a-4934-b044-8e02e1c21ce0` | 三步操作引导｜独立竖屏动效 | `templates/27b5c984-2c9a-4934-b044-8e02e1c21ce0/` | 1080×1920 / 30fps / 180 帧（6.0s） |
+| `29079d7c-ff01-4305-99eb-639105d82d47` | Codex 文件夹工作流：收集、人工筛选与成果交付 | `templates/29079d7c-ff01-4305-99eb-639105d82d47/` | 1080×1920 / 30fps / 540 帧（18.0s） |
+| `2b32f19d-076d-4db6-97bd-b98d4111beff` | 星月来信：文字化作星月，汇入银河 | `templates/2b32f19d-076d-4db6-97bd-b98d4111beff/` | 1536×2048 / 30fps / 750 帧（25.0s） |
+| `2ce87c62-2623-4af7-9cd4-6473e2a231c2` | 树上的秋天化作了月光 | `templates/2ce87c62-2623-4af7-9cd4-6473e2a231c2/` | 3072×4096 / 30fps / 560 帧（18.7s） |
 | `2f3b733d-ab93-4c96-aa09-5e4a8493d856` | 剪纸风 · 收益证据墙（视觉精修版） | `templates/2f3b733d-ab93-4c96-aa09-5e4a8493d856/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `39810e8a-b99c-479b-aca8-3400132ace14` | 引力光群 · 原创 03 | `templates/39810e8a-b99c-479b-aca8-3400132ace14/` | 1280×720 / 30fps / 240 帧（8.0s） |
 | `3acf0ef6-4eef-4192-ba6c-c8023401aa6c` | 排行榜动画 ranking animation | `templates/3acf0ef6-4eef-4192-ba6c-c8023401aa6c/` | 1920×1080 / 30fps / 312 帧（10.4s） |
@@ -32,6 +38,7 @@
 | `4147b360-ba88-46b5-be7b-d277935401cd` | 金缮合缝 · 动态标题模板 | `templates/4147b360-ba88-46b5-be7b-d277935401cd/` | 1920×1080 / 30fps / 482 帧（16.1s） |
 | `41c7c972-ab9f-42e2-8cd9-bd4382114bf1` | 一张卡拆成两类｜分类对比动效 | `templates/41c7c972-ab9f-42e2-8cd9-bd4382114bf1/` | 1280×720 / 30fps / 87 帧（2.9s） |
 | `42fed750-3073-4f33-b499-4a3cf3e50c88` | 文字滑动 | `templates/42fed750-3073-4f33-b499-4a3cf3e50c88/` | 1920×1080 / 60fps / 390 帧（6.5s） |
+| `45ac8f73-1494-4251-b797-e259d8734b60` | JD ?????????? | `templates/45ac8f73-1494-4251-b797-e259d8734b60/` | 1080×1920 / 12fps / 240 帧（20.0s） |
 | `4cd33198-04ab-4e7b-80f7-ede5411dcd4f` | Motion Design. Idol. Package animtion for Power couple pack. | `templates/4cd33198-04ab-4e7b-80f7-ede5411dcd4f/` | 720×1280 / 30fps / 78 帧（2.6s） |
 | `4d1318fa-5fac-4421-a0e0-152f089fbe0c` | 文件自动归类 | `templates/4d1318fa-5fac-4421-a0e0-152f089fbe0c/` | 1920×1080 / 30fps / 180 帧（6.1s） |
 | `4d16d9f6-2002-49f8-9b93-b7e3bb4b2c0e` | 六卡片 · 连续运镜空间画廊 | `templates/4d16d9f6-2002-49f8-9b93-b7e3bb4b2c0e/` | 1920×1080 / 60fps / 776 帧（13.0s） |
@@ -55,12 +62,15 @@
 | `76e411c3-8255-4bcd-9a4c-4ddeb58672b8` | 半调套印 · 动态标题模板 | `templates/76e411c3-8255-4bcd-9a4c-4ddeb58672b8/` | 1920×1080 / 30fps / 488 帧（16.3s） |
 | `772dd12b-cd28-4635-a41d-207f9939c0a4` | ATTENTION:  𝐑𝐞𝐚𝐝 𝐂𝐚𝐩𝐭𝐢𝐨𝐧 👇 | `templates/772dd12b-cd28-4635-a41d-207f9939c0a4/` | 720×1280 / 30fps / 363 帧（12.3s） |
 | `7866332b-23ba-4cc4-9e3e-6fe7e137476d` | K线展示 | `templates/7866332b-23ba-4cc4-9e3e-6fe7e137476d/` | 1920×1080 / 30fps / 217 帧（7.3s） |
+| `7897aa6b-14ae-472a-81df-375a0611dbab` | 前后对比+文字特效 | `templates/7897aa6b-14ae-472a-81df-375a0611dbab/` | 720×1280 / 30fps / 570 帧（19.0s） |
+| `7c2b8bb5-3839-47e1-b9a3-b647600042ff` | 液态铬镜 · 动态标题模板 | `templates/7c2b8bb5-3839-47e1-b9a3-b647600042ff/` | 1920×1080 / 30fps / 488 帧（16.3s） |
 | `7f6a33d3-83e5-4c41-89fe-0910881e46c6` | 鱼眼畸变效果（Fisheye + 摩尔纹 + 暗角） | `templates/7f6a33d3-83e5-4c41-89fe-0910881e46c6/` | 1080×1102 / 30fps / 60 帧（2.0s） |
 | `80483dd8-e5bb-4314-b92f-1dd3c54bf21a` | 机械劳动与创意 | `templates/80483dd8-e5bb-4314-b92f-1dd3c54bf21a/` | 1920×1080 / 60fps / 900 帧（15.0s） |
 | `836d722b-2ad6-4283-b271-8a72afbcb46d` | 秋天落叶随风飘扬动效 | `templates/836d722b-2ad6-4283-b271-8a72afbcb46d/` | 720×1280 / 24fps / 122 帧（5.1s） |
 | `86cf07ce-27d0-44bb-849a-d7ddf31c6075` | 卡片入场与归档｜连续介绍动效 | `templates/86cf07ce-27d0-44bb-849a-d7ddf31c6075/` | 1080×1920 / 30fps / 300 帧（10.0s） |
 | `8850561c-1ae6-4f37-97a7-4f2032acf773` | 排名攀升动效 | `templates/8850561c-1ae6-4f37-97a7-4f2032acf773/` | 1080×1920 / 30fps / 240 帧（8.0s） |
 | `88ad9830-075a-4017-a145-adfead5cbee3` | LeXplume｜Handwriting Animation | `templates/88ad9830-075a-4017-a145-adfead5cbee3/` | 1920×1080 / 30fps / 101 帧（3.4s） |
+| `8b292133-ec1f-46dc-aea7-3da4319c76e5` | Focus · Kinetic Typography ｜ Remotion 复刻 | `templates/8b292133-ec1f-46dc-aea7-3da4319c76e5/` | 702×494 / 30fps / 540 帧（18.0s） |
 | `942d7c76-462e-4f07-92b8-5a9a7306509e` | Looksrare NFT Cards · Remotion 复刻 | `templates/942d7c76-462e-4f07-92b8-5a9a7306509e/` | 960×720 / 30fps / 232 帧（7.7s） |
 | `977d9a88-6a81-417c-a031-d9e45f3ca2d9` | 炫酷斜向文字滚动背景 | `templates/977d9a88-6a81-417c-a031-d9e45f3ca2d9/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `9924802d-2428-4472-89dd-b6e26aceefb0` | 三部分文件 · 聚焦展开 | `templates/9924802d-2428-4472-89dd-b6e26aceefb0/` | 1920×1080 / 60fps / 840 帧（14.0s） |
