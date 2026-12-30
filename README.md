@@ -2,7 +2,7 @@
 
 一个公开仓库收录所有 Motion Face 动效片段的 Remotion 可编辑源码。每个片段一个独立目录 + 一个独立 Composition，共用同一份依赖，装一次即可渲染全部。
 
-## 模板索引（19 个）
+## 模板索引（29 个）
 
 | 动效片段 ID | 标题 | 目录 | 规格 |
 |---|---|---|---|
@@ -10,21 +10,31 @@
 | `0b5c2a71-0732-4830-bd0a-1bdf15ff5f26` | 金粒波浪 · 复刻 01 | `templates/0b5c2a71-0732-4830-bd0a-1bdf15ff5f26/` | 1920×1080 / 30fps / 120 帧（4.0s） |
 | `1e5c08ce-497f-4187-bf3a-826f0744436b` | 徐汇vs长宁户籍出生数：红色禁止符动效 | `templates/1e5c08ce-497f-4187-bf3a-826f0744436b/` | 1080×1920 / 30fps / 165 帧（5.5s） |
 | `24c4cf6a-0746-47e5-8dfc-f1db46c13fad` | 画中画旋落交接 | `templates/24c4cf6a-0746-47e5-8dfc-f1db46c13fad/` | 1920×1080 / 30fps / 92 帧（3.1s） |
+| `27b5c984-2c9a-4934-b044-8e02e1c21ce0` | 三步操作引导｜独立竖屏动效 | `templates/27b5c984-2c9a-4934-b044-8e02e1c21ce0/` | 1080×1920 / 30fps / 180 帧（6.0s） |
+| `3fb9f446-8689-4dff-8e12-a93c2d2e0b86` | 赛博地平线背景 | `templates/3fb9f446-8689-4dff-8e12-a93c2d2e0b86/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `41c7c972-ab9f-42e2-8cd9-bd4382114bf1` | 一张卡拆成两类｜分类对比动效 | `templates/41c7c972-ab9f-42e2-8cd9-bd4382114bf1/` | 1280×720 / 30fps / 87 帧（2.9s） |
 | `4cd33198-04ab-4e7b-80f7-ede5411dcd4f` | Motion Design. Idol. Package animtion for Power couple pack. | `templates/4cd33198-04ab-4e7b-80f7-ede5411dcd4f/` | 720×1280 / 30fps / 78 帧（2.6s） |
 | `4d16d9f6-2002-49f8-9b93-b7e3bb4b2c0e` | 六卡片 · 连续运镜空间画廊 | `templates/4d16d9f6-2002-49f8-9b93-b7e3bb4b2c0e/` | 1920×1080 / 60fps / 776 帧（13.0s） |
 | `5b4f0e51-ed24-482b-9219-e77dbc5413c9` | 热成像扫描加载 | `templates/5b4f0e51-ed24-482b-9219-e77dbc5413c9/` | 720×960 / 30fps / 99 帧（3.3s） |
 | `60dc09c6-9ec8-404b-a3a1-d02e3e334f6b` | 产业时间轴：西岸艺术区2019节点 | `templates/60dc09c6-9ec8-404b-a3a1-d02e3e334f6b/` | 1080×1920 / 30fps / 132 帧（4.4s） |
 | `6afd752d-5e53-470b-8b6f-10e892a26a38` | 东安一村→安澜上海：携程总部的迁移故事 | `templates/6afd752d-5e53-470b-8b6f-10e892a26a38/` | 1080×1920 / 30fps / 173 帧（5.8s） |
+| `6b84bbf5-cc7d-4595-b9c4-5aaca5d98b07` | 炫酷HUD扫描背景 | `templates/6b84bbf5-cc7d-4595-b9c4-5aaca5d98b07/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6` | Money Typography · Remotion 复刻 | `templates/6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6/` | 720×1280 / 30fps / 150 帧（5.0s） |
 | `7f6a33d3-83e5-4c41-89fe-0910881e46c6` | 鱼眼畸变效果（Fisheye + 摩尔纹 + 暗角） | `templates/7f6a33d3-83e5-4c41-89fe-0910881e46c6/` | 1080×1102 / 30fps / 60 帧（2.0s） |
 | `88ad9830-075a-4017-a145-adfead5cbee3` | LeXplume｜Handwriting Animation | `templates/88ad9830-075a-4017-a145-adfead5cbee3/` | 1920×1080 / 30fps / 101 帧（3.4s） |
+| `977d9a88-6a81-417c-a031-d9e45f3ca2d9` | 炫酷斜向文字滚动背景 | `templates/977d9a88-6a81-417c-a031-d9e45f3ca2d9/` | 1920×1080 / 30fps / 180 帧（6.0s） |
+| `9a9fa65f-4ebb-4348-80df-de8ed51a5e53` | 朦胧渐隐点阵背景 | `templates/9a9fa65f-4ebb-4348-80df-de8ed51a5e53/` | 1920×1080 / 30fps / 180 帧（6.0s） |
+| `9e188013-6476-4b96-affb-f0d957a16d0f` | 炫酷科技点阵背景 | `templates/9e188013-6476-4b96-affb-f0d957a16d0f/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `a4b4a21d-9bd9-45d9-a450-f1a8419c673b` | 摄像机·光锥揭画（Camera Beam Reveal · HTML/SVG） | `templates/a4b4a21d-9bd9-45d9-a450-f1a8419c673b/` | 1920×1080 / 60fps / 288 帧（4.8s） |
 | `ad1b3f0a-1770-4743-a28f-9a7ad9c378af` | 立体书：约束越多，作品越能脱颖而出 | `templates/ad1b3f0a-1770-4743-a28f-9a7ad9c378af/` | 1920×1080 / 30fps / 1146 帧（38.2s） |
 | `ad62a740-e37d-41b7-9294-b18a68906599` | fragpunk-logo-recreation Public | `templates/ad62a740-e37d-41b7-9294-b18a68906599/` | 1080×1440 / 30fps / 120 帧（4.0s） |
+| `b5668c83-b03f-4855-8db9-3c5f74e66220` | 炫酷3D透视文字背景 | `templates/b5668c83-b03f-4855-8db9-3c5f74e66220/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `bdde2b16-7ffb-4e5a-b033-bb71c96df34d` | Glass Conversation Bubbles · Remotion 复刻 | `templates/bdde2b16-7ffb-4e5a-b033-bb71c96df34d/` | 720×900 / 60fps / 271 帧（4.5s） |
 | `daaaaa90-58df-4eb1-b069-d4c1a511e1f4` | 四项检查图解｜竖屏设备检查 B-roll | `templates/daaaaa90-58df-4eb1-b069-d4c1a511e1f4/` | 1080×1920 / 30fps / 150 帧（5.0s） |
 | `e42ebb41-e0eb-4c09-8895-5b4df6f21aa2` | Windows · 彩色文件夹与手势 | `templates/e42ebb41-e0eb-4c09-8895-5b4df6f21aa2/` | 720×1280 / 30fps / 145 帧（4.9s） |
+| `e54f5672-2fb8-4019-8116-722e4cd96023` | 极简科技网格背景 | `templates/e54f5672-2fb8-4019-8116-722e4cd96023/` | 1920×1080 / 30fps / 180 帧（6.0s） |
+| `e8855dfe-6cc3-488e-84de-b6b842cd3c1f` | 未来蜂巢光网背景 | `templates/e8855dfe-6cc3-488e-84de-b6b842cd3c1f/` | 1920×1080 / 30fps / 180 帧（6.0s） |
+| `f88d6375-6a9f-4140-a91b-21a62c9170c5` | 柔光流彩颗粒背景 | `templates/f88d6375-6a9f-4140-a91b-21a62c9170c5/` | 1920×1080 / 30fps / 180 帧（6.0s） |
 | `Motion` | 起始脚手架模板 | `src/Motion.tsx` | 1080×1920 / 30fps / 120 帧 |
 
 ## 快速开始
