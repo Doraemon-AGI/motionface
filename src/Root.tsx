@@ -14,10 +14,12 @@ import {Scene as S9} from '../templates/6afd752d-5e53-470b-8b6f-10e892a26a38/Sce
 import {Scene as S10} from '../templates/6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6/Scene';
 import {Scene as S11} from '../templates/7f6a33d3-83e5-4c41-89fe-0910881e46c6/Scene';
 import {Scene as S12} from '../templates/88ad9830-075a-4017-a145-adfead5cbee3/Scene';
-import {Scene as S13} from '../templates/ad1b3f0a-1770-4743-a28f-9a7ad9c378af/Scene';
-import {Scene as S14} from '../templates/ad62a740-e37d-41b7-9294-b18a68906599/Scene';
-import {Scene as S15} from '../templates/daaaaa90-58df-4eb1-b069-d4c1a511e1f4/Scene';
-import {Scene as S16} from '../templates/e42ebb41-e0eb-4c09-8895-5b4df6f21aa2/Scene';
+import {Scene as S13} from '../templates/a4b4a21d-9bd9-45d9-a450-f1a8419c673b/Scene';
+import {Scene as S14} from '../templates/ad1b3f0a-1770-4743-a28f-9a7ad9c378af/Scene';
+import {Scene as S15} from '../templates/ad62a740-e37d-41b7-9294-b18a68906599/Scene';
+import {Scene as S16} from '../templates/bdde2b16-7ffb-4e5a-b033-bb71c96df34d/Scene';
+import {Scene as S17} from '../templates/daaaaa90-58df-4eb1-b069-d4c1a511e1f4/Scene';
+import {Scene as S18} from '../templates/e42ebb41-e0eb-4c09-8895-5b4df6f21aa2/Scene';
 
 export const Root: FC = () => (
   <>
@@ -34,10 +36,12 @@ export const Root: FC = () => (
     <Composition id="6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6" component={S10} durationInFrames={150} fps={30} width={720} height={1280} />
     <Composition id="7f6a33d3-83e5-4c41-89fe-0910881e46c6" component={S11} durationInFrames={60} fps={30} width={1080} height={1102} />
     <Composition id="88ad9830-075a-4017-a145-adfead5cbee3" component={S12} durationInFrames={101} fps={30} width={1920} height={1080} />
-    <Composition id="ad1b3f0a-1770-4743-a28f-9a7ad9c378af" component={S13} durationInFrames={1146} fps={30} width={1920} height={1080} />
-    <Composition id="ad62a740-e37d-41b7-9294-b18a68906599" component={S14} durationInFrames={120} fps={30} width={1080} height={1440} />
-    <Composition id="daaaaa90-58df-4eb1-b069-d4c1a511e1f4" component={S15} durationInFrames={150} fps={30} width={1080} height={1920} />
-    <Composition id="e42ebb41-e0eb-4c09-8895-5b4df6f21aa2" component={S16} durationInFrames={145} fps={30} width={720} height={1280} />
+    <Composition id="a4b4a21d-9bd9-45d9-a450-f1a8419c673b" component={S13} durationInFrames={288} fps={60} width={1920} height={1080} />
+    <Composition id="ad1b3f0a-1770-4743-a28f-9a7ad9c378af" component={S14} durationInFrames={1146} fps={30} width={1920} height={1080} />
+    <Composition id="ad62a740-e37d-41b7-9294-b18a68906599" component={S15} durationInFrames={120} fps={30} width={1080} height={1440} />
+    <Composition id="bdde2b16-7ffb-4e5a-b033-bb71c96df34d" component={S16} durationInFrames={271} fps={60} width={720} height={900} />
+    <Composition id="daaaaa90-58df-4eb1-b069-d4c1a511e1f4" component={S17} durationInFrames={150} fps={30} width={1080} height={1920} />
+    <Composition id="e42ebb41-e0eb-4c09-8895-5b4df6f21aa2" component={S18} durationInFrames={145} fps={30} width={720} height={1280} />
     <Composition id="Motion" component={Motion} durationInFrames={120} fps={30} width={1080} height={1920} />
   </>
 );

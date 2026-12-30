@@ -2,7 +2,7 @@
 
 一个公开仓库收录所有 Motion Face 动效片段的 Remotion 可编辑源码。每个片段一个独立目录 + 一个独立 Composition，共用同一份依赖，装一次即可渲染全部。
 
-## 模板索引（17 个）
+## 模板索引（19 个）
 
 | 动效片段 ID | 标题 | 目录 | 规格 |
 |---|---|---|---|
@@ -19,8 +19,10 @@
 | `6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6` | Money Typography · Remotion 复刻 | `templates/6d626dbe-ebe6-4ae6-bf08-fb22e26eb5a6/` | 720×1280 / 30fps / 150 帧（5.0s） |
 | `7f6a33d3-83e5-4c41-89fe-0910881e46c6` | 鱼眼畸变效果（Fisheye + 摩尔纹 + 暗角） | `templates/7f6a33d3-83e5-4c41-89fe-0910881e46c6/` | 1080×1102 / 30fps / 60 帧（2.0s） |
 | `88ad9830-075a-4017-a145-adfead5cbee3` | LeXplume｜Handwriting Animation | `templates/88ad9830-075a-4017-a145-adfead5cbee3/` | 1920×1080 / 30fps / 101 帧（3.4s） |
+| `a4b4a21d-9bd9-45d9-a450-f1a8419c673b` | 摄像机·光锥揭画（Camera Beam Reveal · HTML/SVG） | `templates/a4b4a21d-9bd9-45d9-a450-f1a8419c673b/` | 1920×1080 / 60fps / 288 帧（4.8s） |
 | `ad1b3f0a-1770-4743-a28f-9a7ad9c378af` | 立体书：约束越多，作品越能脱颖而出 | `templates/ad1b3f0a-1770-4743-a28f-9a7ad9c378af/` | 1920×1080 / 30fps / 1146 帧（38.2s） |
 | `ad62a740-e37d-41b7-9294-b18a68906599` | fragpunk-logo-recreation Public | `templates/ad62a740-e37d-41b7-9294-b18a68906599/` | 1080×1440 / 30fps / 120 帧（4.0s） |
+| `bdde2b16-7ffb-4e5a-b033-bb71c96df34d` | Glass Conversation Bubbles · Remotion 复刻 | `templates/bdde2b16-7ffb-4e5a-b033-bb71c96df34d/` | 720×900 / 60fps / 271 帧（4.5s） |
 | `daaaaa90-58df-4eb1-b069-d4c1a511e1f4` | 四项检查图解｜竖屏设备检查 B-roll | `templates/daaaaa90-58df-4eb1-b069-d4c1a511e1f4/` | 1080×1920 / 30fps / 150 帧（5.0s） |
 | `e42ebb41-e0eb-4c09-8895-5b4df6f21aa2` | Windows · 彩色文件夹与手势 | `templates/e42ebb41-e0eb-4c09-8895-5b4df6f21aa2/` | 720×1280 / 30fps / 145 帧（4.9s） |
 | `Motion` | 起始脚手架模板 | `src/Motion.tsx` | 1080×1920 / 30fps / 120 帧 |
